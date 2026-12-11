@@ -62,7 +62,7 @@ Heslo zkopírované z KeePass databáze (zabezpečené hlavním heslem) zachytil
 
 Vysvětlení: databáze je šifrovaná jen na disku a v paměti KeePass. Při kopírování program heslo **dešifruje a vloží do schránky jako plaintext**, aby ho mohla vložit cílová aplikace. Schránka je sdílená pro všechny procesy uživatele, takže každý program, který ji čte, heslo vidí.
 
-### Závěr (k potvrzení měřením)
+### Závěr
 
 Správce hesel **není odolný proti každému monitorování schránky**. Chrání před ním jen částečně:
 
